@@ -1,0 +1,15 @@
+{
+  "name": "LeafLens Pro AI",
+  "short_name": "LeafLens",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#010805",
+  "theme_color": "#39FF14",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/892/892926.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
